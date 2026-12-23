@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "haikan": {
+      "type": "http",
+      "url": "${HAIKAN_MCP_URL}"
+    }
+  }
+}
